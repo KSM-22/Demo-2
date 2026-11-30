@@ -1,0 +1,10 @@
+res://resources/tileset.tres::0bc63e3e24966ec4e5f2bce57236c36b::1795996757::res://.godot/exported/133200997/export-ee07272916b834d475c5c9cc7f9878a6-tileset.res
+res://scenes/bat.tscn::8cb9d93e8770d5f04cf5b32f5695c256::1795991052::res://.godot/exported/133200997/export-57e94ce2dfcf99012065b2425fc7dc36-bat.scn
+res://scenes/diddy.tscn::29a92989f5be4c60773e81fed5be0508::1795991052::res://.godot/exported/133200997/export-567243a841d053ef78c5b4682be99d71-diddy.scn
+res://scenes/fifty.tscn::c15a914f65eadcdddad5be2a787b7121::1795991052::res://.godot/exported/133200997/export-c9503ac870abd20453f554462a39704e-fifty.scn
+res://scenes/gem.tscn::aa25400c346f538cf3969af4cda5b96b::1795991052::res://.godot/exported/133200997/export-fa94d80c79443cafd97424b1f6456eb7-gem.scn
+res://scenes/hud.tscn::012216bf176dab5b38a0046ca68c0d52::1795991052::res://.godot/exported/133200997/export-38bf74ff262409a94a41206b2b776d33-hud.scn
+res://scenes/level.tscn::27e788d2b620648f152c586f6848f548::1795999422::res://.godot/exported/133200997/export-a0631f9feb269b9ee464fe0e4794e617-level.scn
+res://scenes/player.tscn::ba76a29394b222c24596c84954fd94c4::1795991052::res://.godot/exported/133200997/export-234fb6894ec6226e856ab7f825500d3d-player.scn
+res://scenes/spike.tscn::76a9a802bccccd19df2854a781f40cf8::1795991052::res://.godot/exported/133200997/export-9f66bc2a5b738b9ace7cde5821527d98-spike.scn
+res://scenes/title.tscn::1d8165db1a406bad203ee830edda546e::1795991959::res://.godot/exported/133200997/export-1f317455290310368203a73618de45af-title.scn

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cc3klitdngl3m"]
+
+[ext_resource type="Script" uid="uid://du85n8qal46kh" path="res://scripts/level.gd" id="1_level"]
+[ext_resource type="TileSet" uid="uid://dnqre1860ow1l" path="res://resources/tileset.tres" id="2_tileset"]
+[ext_resource type="AudioStream" uid="uid://csybkhekx8pfa" path="res://assets/audio/musica.mp3" id="3_w8frs"]
+
+[node name="Level" type="Node2D" unique_id=596816349]
+script = ExtResource("1_level")
+
+[node name="Background" type="Node2D" parent="." unique_id=1317482187]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=454433201]
+tile_set = ExtResource("2_tileset")
+format = 2
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="TileMap" unique_id=1444299690]
+stream = ExtResource("3_w8frs")
+
+[node name="Decor" type="Node2D" parent="." unique_id=93277657]
+
+[node name="Hazards" type="Node2D" parent="." unique_id=1445176260]
+
+[node name="Items" type="Node2D" parent="." unique_id=1186330631]
+
+[node name="Enemies" type="Node2D" parent="." unique_id=1587094447]
+
+[node name="Actors" type="Node2D" parent="." unique_id=351129575]

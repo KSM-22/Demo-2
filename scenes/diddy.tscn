@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/diddy.gd" id="1_diddy"]
+[ext_resource type="AudioStream" path="res://assets/audio/hee_hee.mp3" id="2_hee"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(24, 14)
+
+[node name="Diddy" type="Node2D"]
+script = ExtResource("1_diddy")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -14)
+
+[node name="Hurtbox" type="Area2D" parent="."]
+collision_layer = 32
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape2D" parent="Hurtbox"]
+position = Vector2(0, -22)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="SfxHee" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_hee")

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/gem.gd" id="1_gem"]
+[ext_resource type="AudioStream" path="res://assets/audio/moeda.wav" id="2_sfx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 10.0
+
+[node name="Gem" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_gem")
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_1")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+
+[node name="Sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_sfx")
